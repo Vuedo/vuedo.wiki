@@ -2,22 +2,23 @@
 
 ## A list with the most significant dependencies and plugins used in the project
 
-- [babel-core](https://github.com/babel/babel)
-- [babelify](https://github.com/babel/babelify)
-- [bootstrap-sass](https://github.com/twbs/bootstrap-sass)
-- [css-loader](https://github.com/webpack/css-loader)
-- [gulp](https://github.com/gulpjs/gulp)
+### General
+
+- [laravel-elixir](https://github.com/laravel/elixir) -Laravel Elixir provides API for defining basic Gulp tasks for Laravel application. 
+- [vueify](https://github.com/vuejs/vueify)
+- [babel](https://github.com/babel/babel) - Babel is a JavaScript compiler.
+- [gulp](https://github.com/gulpjs/gulp) - Workflow Automation
+
+
 - [jquery](https://jquery.com/)
-- [laravel-elixir](https://github.com/laravel/elixir)
 - [pnotify](https://github.com/sciactive/pnotify) - Plugin for notifications when actions happen. Developed by SciActive
 - [sweetalert2](https://github.com/limonte/sweetalert2) - An awesome replacement for JavaScript's popup boxes.
-- [vue](https://github.com/vuejs/vue) 
-- [vue-loader](https://github.com/vuejs/vue-loader)
 - [vue-multiselect](https://github.com/monterail/vue-multiselect)
-- [vue-resource](https://github.com/vuejs/vue-resource) - HTTP client for Vue.js
+dashboard front end
+- [vue](https://github.com/vuejs/vue) 
 - [vue-router](https://github.com/vuejs/vue-router) - The official router for Vue.js.
-- [vueify](https://github.com/vuejs/vueify)
-- [webpack](https://github.com/webpack/webpack) 
+- [vue-resource](https://github.com/vuejs/vue-resource) - HTTP client for Vue.js
+
 - [erusev/parsedown](https://github.com/erusev/parsedown)
 - [cyvelnet/laravel5-fractal](https://github.com/Cyvelnet/laravel5-fractal)
 - [vinkla/hashids](https://github.com/vinkla/hashids)
