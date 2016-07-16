@@ -1,4 +1,13 @@
-# A list with the most significant libraries used in Vuedo.
+# Technical Description
+
+The dashboard is a collection of **Vue Components**.
+Vue does the routing using **Vue Router** while **Laravel provides the API**. We also use **Vue Resource** to make web requests. A lot of JavaScript and PHP plugins are being used in this project.
+
+The template we picked is [AdminLTE](https://almsaeedstudio.com/preview), which is a great open source template based on Bootstrap.
+
+Within the blog, the **routing and templating** are handled by Laravel. We picked this way to benefit from the power of Blade.
+
+# These are most significant libraries used in Vuedo
 
 ## Dashboard
 - [vue](https://github.com/vuejs/vue)
