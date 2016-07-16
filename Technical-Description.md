@@ -5,13 +5,13 @@
 - [laravel-elixir](https://github.com/laravel/elixir) - Laravel Elixir provides API for defining basic Gulp tasks for Laravel application. 
 - [vueify](https://github.com/vuejs/vueify) - Allows browserify transform for single-file Vue components
 - [babel](https://github.com/babel/babel) - Babel is a JavaScript compiler.
-- [gulp](https://github.com/gulpjs/gulp) - Workflow Automation used to build files
+- [gulp](https://github.com/gulpjs/gulp) - Workflow Automation used for fast builds. 
 - [phpunit/phpunit](https://github.com/sebastianbergmann/phpunit) - Used to test the application.
 
 ## Dashboard
 
 - [vue](https://github.com/vuejs/vue) - The library used to build the dashboard.
-- [vue-router](https://github.com/vuejs/vue-router) - The router for Vue.js, used in all dashboard routes .
+- [vue-router](https://github.com/vuejs/vue-router) - The router for Vue.js, used in all dashboard routes.
 - [vue-resource](https://github.com/vuejs/vue-resource) - HTTP client for Vue.js, to make web requests.
 - [pnotify](https://github.com/sciactive/pnotify) - Plugin for notifications when actions happen. 
 - [sweetalert2](https://github.com/limonte/sweetalert2) - For popup boxes asking and informing the user.
