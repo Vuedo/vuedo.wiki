@@ -1,4 +1,4 @@
-# A list with the most significant libraries used in the project
+# A list with the most significant libraries used in Vuedo.
 
 ## Dashboard
 - [vue](https://github.com/vuejs/vue)
