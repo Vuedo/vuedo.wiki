@@ -7,6 +7,8 @@ The template we picked is [AdminLTE](https://almsaeedstudio.com/preview), which 
 
 Within the blog, the **routing and templating** are handled by Laravel. We picked this way to benefit from the power of Blade.
 
+[Clean Blog](https://startbootstrap.com/template-overviews/clean-blog/) is the selected open source Bootstrap blog theme for Vuedo.
+
 # These are most significant libraries used in Vuedo
 
 ## Dashboard
